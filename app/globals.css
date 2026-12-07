@@ -1,0 +1,15 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+:root{--bg:8 8 8;--card:17 17 17;--fg:255 255 255;--muted:161 161 170;--line:38 38 38;color-scheme:dark}
+html.light{--bg:245 245 245;--card:255 255 255;--fg:17 17 17;--muted:102 102 102;--line:229 229 229;color-scheme:light}
+html.theme-transition *,html.theme-transition *::before,html.theme-transition *::after{transition:background-color .3s ease,color .3s ease,border-color .3s ease,fill .3s ease!important}
+html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}.lenis.lenis-stopped{overflow:hidden}
+html{scroll-padding-top:5rem}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media (pointer:fine){body.has-cursor,body.has-cursor a,body.has-cursor button{cursor:none}}
+body{background:rgb(var(--bg));color:rgb(var(--fg));overflow-x:hidden}
+::selection{background:rgb(var(--fg));color:rgb(var(--bg))}
+.glass{background:rgb(var(--card)/.7);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgb(var(--line))}
+.grid-bg{background-image:linear-gradient(rgb(var(--fg)/.05) 1px,transparent 1px),linear-gradient(90deg,rgb(var(--fg)/.05) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(ellipse at 50% 30%,#000 20%,transparent 70%);mask-image:radial-gradient(ellipse at 50% 30%,#000 20%,transparent 70%)}
+:focus-visible{outline:2px solid rgb(var(--fg));outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+html.no-intro #intro{display:none}

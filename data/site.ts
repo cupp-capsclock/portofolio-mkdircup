@@ -1,0 +1,25 @@
+export const site = {
+  name: "Muh. Dedy Yusuf",
+  brand: "MkdirCup",
+  headline: "Student Developer & Web Developer",
+  tagline: "Building digital experiences through creativity and code.",
+  github: "https://github.com/cupp-capsclock/",
+  githubUser: "MkdirCup",
+  githubHandle: "cupp-capsclock",
+  email: process.env.NEXT_PUBLIC_EMAIL || "",
+  siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000",
+  nav: [
+    { label: "Home", href: "#home" },
+    { label: "About", href: "#about" },
+    { label: "Projects", href: "#projects" },
+    { label: "GitHub", href: "#github" },
+    { label: "Contact", href: "#contact" },
+  ],
+  info: [
+    ["Name", "Muh. Dedy Yusuf"],
+    ["Education", "SMK Karya Bhakti Brebes"],
+    ["Major", "Teknik Komputer dan Jaringan"],
+    ["Location", "Brebes, Indonesia"],
+    ["Focus", "Web Development"],
+  ] as [string, string][],
+};

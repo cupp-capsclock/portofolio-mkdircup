@@ -4,7 +4,7 @@
 
 # MkdirCup Portfolio
 
-Website portofolio **Muh. Dedy Yusuf (MkdirCup)** — Student Developer & Web Developer.<br />
+Website portofolio **(MkdirCup)** — Student Developer & Web Developer.<br />
 *Building digital experiences through creativity and code.*
 
 ![Next.js](https://img.shields.io/badge/Next.js-15-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)

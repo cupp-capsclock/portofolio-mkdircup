@@ -1,0 +1,43 @@
+Copyright (c) 2026 MkdirCup. All Rights Reserved.
+
+PROPRIETARY LICENSE
+
+This repository, including its source code, design, layout, text content,
+images, logos, animations, and all other assets (the "Work"), is the exclusive
+property of MkdirCup. The Work is made visible for viewing
+and evaluation purposes only (for example, by recruiters, clients, or
+collaborators). No open-source license is granted.
+
+1. PERMITTED USE
+   You may view the Work and run it locally on your own device solely to
+   evaluate it. No other use is permitted without prior written permission.
+
+2. PROHIBITED USE
+   Without prior written permission from the owner, you may NOT:
+   a. copy, clone for reuse, fork for redistribution, modify, or create
+      derivative works from the Work or any part of it;
+   b. reuse the design, layout, source code, text, or assets in your own
+      website, portfolio, product, or template;
+   c. redistribute, republish, sublicense, sell, or host the Work or any part
+      of it, whether free of charge or for payment;
+   d. remove or alter this notice or any copyright attribution;
+   e. use the names "MkdirCup", the logos, or the profile
+      photo to represent yourself or any other project.
+
+3. THIRD-PARTY COMPONENTS
+   This Work uses open-source libraries (such as Next.js, React, Tailwind CSS,
+   Framer Motion, Lenis, and Lucide). Those libraries remain under their own
+   licenses. This notice applies only to the original work of the owner.
+
+4. OWNERSHIP
+   All rights not expressly granted are reserved. Nothing in this notice
+   transfers any ownership or intellectual property right to you.
+
+5. NO WARRANTY
+   THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED. THE OWNER IS NOT LIABLE FOR ANY CLAIM OR DAMAGE ARISING FROM THE
+   USE OF THE WORK.
+
+6. PERMISSION REQUESTS
+   To request permission to use any part of the Work, contact the owner via
+   https://github.com/cupp-capsclock/

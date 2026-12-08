@@ -26,4 +26,12 @@ export const projects: Project[] = [
     tech: ["Express", "Web Development"],
     thumbnail: "/projects/snapinsta.jpg",
   },
+  {
+    slug: "snapfb",
+    title: "SnapFB",
+    url: "https://www.snapfb.my.id/",
+    description: "Platform berbasis web untuk membantu pengguna memproses tautan video Facebook dan menyediakan pilihan pengunduhan video MP4 HD serta ekstraksi audio MP3.",
+    tech: ["Express", "Web Development"],
+    thumbnail: "/projects/snapfb.jpg",
+  },
 ];

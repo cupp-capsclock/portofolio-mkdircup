@@ -7,7 +7,8 @@ export const site = {
   githubUser: "MkdirCup",
   githubHandle: "cupp-capsclock",
   email: process.env.NEXT_PUBLIC_EMAIL || "",
-  siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000",
+  // URL utama website (dipakai untuk sitemap, robots, canonical, Open Graph)
+  siteUrl: (process.env.NEXT_PUBLIC_SITE_URL || "https://www.mkdircupfolio.my.id").replace(/\/$/, ""),
   nav: [
     { label: "Home", href: "#home" },
     { label: "About", href: "#about" },

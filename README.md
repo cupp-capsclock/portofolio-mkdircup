@@ -14,7 +14,7 @@ Website portofolio **(MkdirCup)** — Student Developer & Web Developer.<br />
 ![Vercel](https://img.shields.io/badge/Deploy-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![License](https://img.shields.io/badge/License-All%20Rights%20Reserved-b91c1c?style=for-the-badge)
 
-[Live Demo](https://LINK_PORTOFOLIO) · [GitHub](https://github.com/cupp-capsclock/) · [Laporkan Bug](https://github.com/cupp-capsclock/REPO/issues)
+[Live Demo](https://www.mkdircupfolio.my.id/) · [GitHub](https://github.com/cupp-capsclock/) · [Laporkan Bug](https://github.com/cupp-capsclock/REPO/issues)
 
 </div>
 

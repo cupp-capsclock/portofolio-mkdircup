@@ -1,6 +1,7 @@
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import About from "@/components/About";
+import Experience from "@/components/Experience";
 import Projects from "@/components/Projects";
 import Github from "@/components/Github";
 import Contact from "@/components/Contact";
@@ -15,6 +16,8 @@ export default function Page() {
         <Hero />
         <Divider />
         <About />
+        <Divider />
+        <Experience />
         <Divider />
         <Projects />
         <Divider />
